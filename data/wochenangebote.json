@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026-11-30-automatic-0f375ff352e9",
-  "reviewedOn": "2026-11-30",
-  "lastCheckedOn": "2026-11-30",
-  "generatedAt": "2026-11-30T17:13:06+00:00",
+  "catalogVersion": "2026-12-04-automatic-100820f30d7c",
+  "reviewedOn": "2026-12-04",
+  "lastCheckedOn": "2026-12-04",
+  "generatedAt": "2026-12-04T06:09:48+00:00",
   "coverage": "Automatische Auswahl: Pasta, Butter und Kaffee. Kein vollständiger Marktvergleich.",
   "sources": [
     {
@@ -35,12 +35,12 @@
       "validFrom": "2026-11-30",
       "validTo": "2026-12-05",
       "pdfPage": 32,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1432778/1/pdf/complete.pdf",
+      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1432778/4/pdf/complete.pdf",
       "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1432778",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "f1b7f3b5362cd125616727e5be1b39402dbc5937e0fe4d526ab4ed195350173c",
+        "pdfSha256": "bd2024f6c6f4a420f8c89a295e1e72961692c60dd574eb8b9b12b0638d9458e4",
         "printedUnitPriceCents": 198,
         "caption": "BERNBACHER   Bella Pasta Hartweizennudeln Versch. Sorten, je 500 g (1 kg = 1.98)"
       },
@@ -62,12 +62,12 @@
       "validFrom": "2026-11-30",
       "validTo": "2026-12-05",
       "pdfPage": 34,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1432778/1/pdf/complete.pdf",
+      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1432778/4/pdf/complete.pdf",
       "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1432778",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "f1b7f3b5362cd125616727e5be1b39402dbc5937e0fe4d526ab4ed195350173c",
+        "pdfSha256": "bd2024f6c6f4a420f8c89a295e1e72961692c60dd574eb8b9b12b0638d9458e4",
         "printedUnitPriceCents": 1098,
         "caption": "JACOBS Kaffee Versch. Sorten,  gemahlen, je 500 g (1 kg = 10.98)"
       },
