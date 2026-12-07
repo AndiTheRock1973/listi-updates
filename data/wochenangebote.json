@@ -1,75 +1,180 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026-12-04-automatic-100820f30d7c",
-  "reviewedOn": "2026-12-04",
-  "lastCheckedOn": "2026-12-04",
-  "generatedAt": "2026-12-04T06:09:48+00:00",
+  "catalogVersion": "2026-12-07-automatic-6a1897bbfe42",
+  "reviewedOn": "2026-12-07",
+  "lastCheckedOn": "2026-12-07",
+  "generatedAt": "2026-12-07T17:20:50+00:00",
   "coverage": "Automatische Auswahl: Pasta, Butter und Kaffee. Kein vollständiger Marktvergleich.",
   "sources": [
     {
       "market": "PENNY",
       "state": "ok",
-      "count": 2,
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-05"
+      "count": 4,
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-12"
     },
     {
       "market": "Lidl",
-      "state": "failed",
-      "retained": 0,
-      "reason": "PDF cover validity not explicit"
+      "state": "ok",
+      "count": 2,
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-12"
     }
   ],
   "offers": [
     {
-      "id": "b64e65383c0fb56039dc6e68",
-      "market": "PENNY",
-      "location": "Eichenau · Hauptstraße 17–19",
-      "title": "BERNBACHER Bella Pasta Hartweizennudeln",
-      "brand": "BERNBACHER",
-      "category": "pasta",
-      "variants": [],
-      "attributes": [],
-      "priceCents": 99,
-      "quantityGrams": 500,
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-05",
-      "pdfPage": 32,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1432778/4/pdf/complete.pdf",
-      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1432778",
-      "verified": true,
-      "verificationMethod": "pdf_text_crosscheck",
-      "evidence": {
-        "pdfSha256": "bd2024f6c6f4a420f8c89a295e1e72961692c60dd574eb8b9b12b0638d9458e4",
-        "printedUnitPriceCents": 198,
-        "caption": "BERNBACHER   Bella Pasta Hartweizennudeln Versch. Sorten, je 500 g (1 kg = 1.98)"
-      },
-      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
-    },
-    {
-      "id": "620ec9017f2de20f108ec673",
-      "market": "PENNY",
-      "location": "Eichenau · Hauptstraße 17–19",
-      "title": "JACOBS Kaffee",
-      "brand": "JACOBS",
+      "id": "b58ecd111dbc7778b8709821",
+      "market": "Lidl",
+      "location": "Maisach · Maisacher Straße 61",
+      "title": "BELLAROM Kaffee Kräftig Gemahlen",
+      "brand": "BELLAROM",
       "category": "coffee",
       "variants": [
         "ground"
       ],
       "attributes": [],
-      "priceCents": 549,
+      "priceCents": 299,
       "quantityGrams": 500,
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-05",
-      "pdfPage": 34,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1432778/4/pdf/complete.pdf",
-      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1432778",
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-12",
+      "pdfPage": 1,
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22cc4-3d39-7078-b75b-f8d35c219b87/Aktionsprospekt-07-12-2026-12-12-2026-03.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "bd2024f6c6f4a420f8c89a295e1e72961692c60dd574eb8b9b12b0638d9458e4",
-        "printedUnitPriceCents": 1098,
-        "caption": "JACOBS Kaffee Versch. Sorten,  gemahlen, je 500 g (1 kg = 10.98)"
+        "pdfSha256": "90a09b6a3eef3add21d082da2c797991e80ecf8b7887e986ec67c76f2ea7a6f2",
+        "printedUnitPriceCents": 598,
+        "caption": "BELLAROM Kaffee Kräftig Gemahlen. Je 500 g; 1 kg = 5.98"
+      },
+      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
+    },
+    {
+      "id": "cd47cad1fa5b18566a5dc884",
+      "market": "Lidl",
+      "location": "Maisach · Maisacher Straße 61",
+      "title": "MEGGLE Streichzart/ Feine Butter",
+      "brand": "MEGGLE",
+      "category": "butter",
+      "variants": [],
+      "attributes": [],
+      "priceCents": 95,
+      "quantityGrams": 250,
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-12",
+      "pdfPage": 12,
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22cc4-3d39-7078-b75b-f8d35c219b87/Aktionsprospekt-07-12-2026-12-12-2026-03.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "verified": true,
+      "verificationMethod": "pdf_text_crosscheck",
+      "evidence": {
+        "pdfSha256": "90a09b6a3eef3add21d082da2c797991e80ecf8b7887e986ec67c76f2ea7a6f2",
+        "printedUnitPriceCents": 380,
+        "caption": "MEGGLE Streichzart/ Feine Butter Versch. Sorten. Gekühlt. Je 250 g 1 kg = 3.80"
+      },
+      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
+    },
+    {
+      "id": "6e607613139cf357626b3edf",
+      "market": "PENNY",
+      "location": "Eichenau · Hauptstraße 17–19",
+      "title": "BERCHTES GADENER LAND Bergbauern- butter",
+      "brand": "BERCHTES­",
+      "category": "butter",
+      "variants": [],
+      "attributes": [],
+      "priceCents": 199,
+      "quantityGrams": 250,
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-12",
+      "pdfPage": 10,
+      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1438373/1/pdf/complete.pdf",
+      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1438373",
+      "verified": true,
+      "verificationMethod": "pdf_text_crosscheck",
+      "evidence": {
+        "pdfSha256": "c42e5129ce22f5d82af8d76d3abb8d18843ad6027835e06c939035cbd6db9a50",
+        "printedUnitPriceCents": 796,
+        "caption": "BERCHTES GADENER  LAND Bergbauern- butter je 250 g (1 kg = 7.96)"
+      },
+      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
+    },
+    {
+      "id": "54ef8cbba66ab440ec9ddc80",
+      "market": "PENNY",
+      "location": "Eichenau · Hauptstraße 17–19",
+      "title": "DALLMAYR Kaffeepads Crema d’Oro Intensa",
+      "brand": "DALLMAYR",
+      "category": "coffee",
+      "variants": [
+        "pads"
+      ],
+      "attributes": [],
+      "priceCents": 222,
+      "quantityGrams": 112,
+      "validFrom": "2026-12-10",
+      "validTo": "2026-12-12",
+      "pdfPage": 42,
+      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1438373/1/pdf/complete.pdf",
+      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1438373",
+      "verified": true,
+      "verificationMethod": "pdf_text_crosscheck",
+      "evidence": {
+        "pdfSha256": "c42e5129ce22f5d82af8d76d3abb8d18843ad6027835e06c939035cbd6db9a50",
+        "printedUnitPriceCents": 1982,
+        "caption": "DALLMAYR Kaffeepads Crema d’Oro Intensa, je 112 g (1 kg = 19.82) oder"
+      },
+      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
+    },
+    {
+      "id": "e91620a928d915bb6ed2a1aa",
+      "market": "PENNY",
+      "location": "Eichenau · Hauptstraße 17–19",
+      "title": "MÖVENPICK Kaffee",
+      "brand": "MÖVENPICK",
+      "category": "coffee",
+      "variants": [
+        "ground"
+      ],
+      "attributes": [],
+      "priceCents": 599,
+      "quantityGrams": 500,
+      "validFrom": "2026-12-10",
+      "validTo": "2026-12-12",
+      "pdfPage": 42,
+      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1438373/1/pdf/complete.pdf",
+      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1438373",
+      "verified": true,
+      "verificationMethod": "pdf_text_crosscheck",
+      "evidence": {
+        "pdfSha256": "c42e5129ce22f5d82af8d76d3abb8d18843ad6027835e06c939035cbd6db9a50",
+        "printedUnitPriceCents": 1198,
+        "caption": "MÖVENPICK Kaffee Versch. Sorten,  gemahlen, je 500 g (1 kg = 11.98)"
+      },
+      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
+    },
+    {
+      "id": "800034105052a300ba51fffd",
+      "market": "PENNY",
+      "location": "Eichenau · Hauptstraße 17–19",
+      "title": "TRESS Nudeln Eierteigware",
+      "brand": "TRESS",
+      "category": "pasta",
+      "variants": [],
+      "attributes": [],
+      "priceCents": 222,
+      "quantityGrams": 500,
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-12",
+      "pdfPage": 24,
+      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1438373/1/pdf/complete.pdf",
+      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1438373",
+      "verified": true,
+      "verificationMethod": "pdf_text_crosscheck",
+      "evidence": {
+        "pdfSha256": "c42e5129ce22f5d82af8d76d3abb8d18843ad6027835e06c939035cbd6db9a50",
+        "printedUnitPriceCents": 444,
+        "caption": "TRESS Nudeln Eierteigware, versch. Sorten, je 500 g (1 kg = 4.44)"
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
     }
