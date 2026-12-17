@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "catalogVersion": "2026-12-14-automatic-ad869e738730",
-  "reviewedOn": "2026-12-14",
-  "lastCheckedOn": "2026-12-14",
-  "generatedAt": "2026-12-14T23:01:32+00:00",
+  "catalogVersion": "2026-12-17-automatic-fb76b0bd8d43",
+  "reviewedOn": "2026-12-17",
+  "lastCheckedOn": "2026-12-17",
+  "generatedAt": "2026-12-17T11:49:40+00:00",
   "coverage": "Automatische Auswahl: Pasta, Butter, Kaffee, Toastbrot, Rindfleisch, Milch, Nudelsauce, Cola, Wurst und Käse. Kein vollständiger Marktvergleich.",
   "sources": [
     {
@@ -526,12 +526,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 5,
-      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/644e855d-c308-49ad-8889-e0e1b5647de8.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
+      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/42b813ab-21be-4bc9-b528-665fefc16056.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
       "sourceUrl": "https://prospekt.aldi-sued.de/kw51-26-op-mp",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "74743dd22aa52315ab53fcaab6a5e391ea3d5be9013dc43a2b211e83f0f6f723",
+        "pdfSha256": "cecf52a09a4b435ab57137e044affd5e52c7611e43d071133c6350f4cf2993ad",
         "printedUnitPriceCents": 996,
         "caption": "BERGADER Bergbauern Käse Versch. Sorten; je 250-g-Packung; kg-Preis 9.96"
       },
@@ -558,12 +558,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 6,
-      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/644e855d-c308-49ad-8889-e0e1b5647de8.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
+      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/42b813ab-21be-4bc9-b528-665fefc16056.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
       "sourceUrl": "https://prospekt.aldi-sued.de/kw51-26-op-mp",
       "verified": true,
       "verificationMethod": "pdf_1l_price",
       "evidence": {
-        "pdfSha256": "74743dd22aa52315ab53fcaab6a5e391ea3d5be9013dc43a2b211e83f0f6f723",
+        "pdfSha256": "cecf52a09a4b435ab57137e044affd5e52c7611e43d071133c6350f4cf2993ad",
         "caption": "BÄRENMARKE H-Milch 3,5 % bzw. 1,5 % Fett; je 1-l-Packung",
         "printedQuantity": "1 l",
         "priceLine": "0.88"
@@ -584,12 +584,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 15,
-      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/644e855d-c308-49ad-8889-e0e1b5647de8.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
+      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/42b813ab-21be-4bc9-b528-665fefc16056.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
       "sourceUrl": "https://prospekt.aldi-sued.de/kw51-26-op-mp",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "74743dd22aa52315ab53fcaab6a5e391ea3d5be9013dc43a2b211e83f0f6f723",
+        "pdfSha256": "cecf52a09a4b435ab57137e044affd5e52c7611e43d071133c6350f4cf2993ad",
         "printedUnitPriceCents": 200,
         "caption": "CUCINA Pasta al Bronzo Versch. Sorten; je 500-g-Packung; kg-Preis 2.00"
       },
@@ -609,12 +609,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 13,
-      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/644e855d-c308-49ad-8889-e0e1b5647de8.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
+      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/42b813ab-21be-4bc9-b528-665fefc16056.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
       "sourceUrl": "https://prospekt.aldi-sued.de/kw51-26-op-mp",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "74743dd22aa52315ab53fcaab6a5e391ea3d5be9013dc43a2b211e83f0f6f723",
+        "pdfSha256": "cecf52a09a4b435ab57137e044affd5e52c7611e43d071133c6350f4cf2993ad",
         "printedUnitPriceCents": 1330,
         "caption": "EMMI Raclette-Käse 300-g-Packung; kg-Preis 13.30"
       },
@@ -637,12 +637,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 16,
-      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/644e855d-c308-49ad-8889-e0e1b5647de8.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
+      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/42b813ab-21be-4bc9-b528-665fefc16056.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
       "sourceUrl": "https://prospekt.aldi-sued.de/kw51-26-op-mp",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "74743dd22aa52315ab53fcaab6a5e391ea3d5be9013dc43a2b211e83f0f6f723",
+        "pdfSha256": "cecf52a09a4b435ab57137e044affd5e52c7611e43d071133c6350f4cf2993ad",
         "printedUnitPriceCents": 573,
         "caption": "MEINE METZGEREI Grobe Bratwurst Vom Schwein; 400-g- Packung; kg-Preis 5.73"
       },
@@ -662,12 +662,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 14,
-      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/644e855d-c308-49ad-8889-e0e1b5647de8.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
+      "pdfUrl": "https://view.publitas.com/73714/3587913/pdfs/42b813ab-21be-4bc9-b528-665fefc16056.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
       "sourceUrl": "https://prospekt.aldi-sued.de/kw51-26-op-mp",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "74743dd22aa52315ab53fcaab6a5e391ea3d5be9013dc43a2b211e83f0f6f723",
+        "pdfSha256": "cecf52a09a4b435ab57137e044affd5e52c7611e43d071133c6350f4cf2993ad",
         "printedUnitPriceCents": 994,
         "caption": "SALAKIS Schafskäse 180-g-Packung; kg-Preis 9.94"
       },
@@ -904,12 +904,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 6,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a275d2-ee9b-714f-ac29-09df87b3a08a/Aktionsprospekt-14-12-2026-19-12-2026-00.pdf",
-      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-c6980b/ar/0?_ab=1&lf=HHZ",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a27acf-718d-779f-8d7c-95cecf0896a9/Aktionsprospekt-14-12-2026-19-12-2026-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "0b30eccfc95f0ddd122c24bf9e7302e68f125ab607a355708ccaf7685a8af5c2",
+        "pdfSha256": "654246518daea369903efb28b400f238aee05b27f020bdd65b1c84006482869c",
         "printedUnitPriceCents": 448,
         "caption": "BARILLA Pasta Sauce Versch. Sorten. Je 400 g 1 kg = 4.48"
       },
@@ -931,12 +931,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 37,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a275d2-ee9b-714f-ac29-09df87b3a08a/Aktionsprospekt-14-12-2026-19-12-2026-00.pdf",
-      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-c6980b/ar/0?_ab=1&lf=HHZ",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a27acf-718d-779f-8d7c-95cecf0896a9/Aktionsprospekt-14-12-2026-19-12-2026-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "0b30eccfc95f0ddd122c24bf9e7302e68f125ab607a355708ccaf7685a8af5c2",
+        "pdfSha256": "654246518daea369903efb28b400f238aee05b27f020bdd65b1c84006482869c",
         "printedUnitPriceCents": 845,
         "caption": "BIOLAND Käse scheiben Versch. Sorten. Gekühlt. Je 200 g 1 kg = 8.45"
       },
@@ -957,12 +957,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 1,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a275d2-ee9b-714f-ac29-09df87b3a08a/Aktionsprospekt-14-12-2026-19-12-2026-00.pdf",
-      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-c6980b/ar/0?_ab=1&lf=HHZ",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a27acf-718d-779f-8d7c-95cecf0896a9/Aktionsprospekt-14-12-2026-19-12-2026-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_volume_crosscheck",
       "evidence": {
-        "pdfSha256": "0b30eccfc95f0ddd122c24bf9e7302e68f125ab607a355708ccaf7685a8af5c2",
+        "pdfSha256": "654246518daea369903efb28b400f238aee05b27f020bdd65b1c84006482869c",
         "caption": "COCA- COLA/FANTA/ SPRITE/ MEZZO MIX Teilweise koffeinhaltig. Je 1,25 l zzgl. 0.25 Pfand 1 l = 0.63",
         "printedUnitPriceCents": 63
       },
@@ -984,12 +984,12 @@
       "validFrom": "2026-12-17",
       "validTo": "2026-12-19",
       "pdfPage": 64,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a275d2-ee9b-714f-ac29-09df87b3a08a/Aktionsprospekt-14-12-2026-19-12-2026-00.pdf",
-      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-c6980b/ar/0?_ab=1&lf=HHZ",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a27acf-718d-779f-8d7c-95cecf0896a9/Aktionsprospekt-14-12-2026-19-12-2026-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "0b30eccfc95f0ddd122c24bf9e7302e68f125ab607a355708ccaf7685a8af5c2",
+        "pdfSha256": "654246518daea369903efb28b400f238aee05b27f020bdd65b1c84006482869c",
         "printedUnitPriceCents": 998,
         "caption": "MELITTA Kaffee Auslese Versch. Sorten. Je 500 g 1 kg = 9.98"
       },
@@ -1011,12 +1011,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 37,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a275d2-ee9b-714f-ac29-09df87b3a08a/Aktionsprospekt-14-12-2026-19-12-2026-00.pdf",
-      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-c6980b/ar/0?_ab=1&lf=HHZ",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a27acf-718d-779f-8d7c-95cecf0896a9/Aktionsprospekt-14-12-2026-19-12-2026-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "0b30eccfc95f0ddd122c24bf9e7302e68f125ab607a355708ccaf7685a8af5c2",
+        "pdfSha256": "654246518daea369903efb28b400f238aee05b27f020bdd65b1c84006482869c",
         "printedUnitPriceCents": 595,
         "caption": "MILBONA Frischkäse becher Versch. Sorten. Gekühlt. Je 200 g 1 kg = 5.95"
       },
@@ -1036,12 +1036,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 36,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a275d2-ee9b-714f-ac29-09df87b3a08a/Aktionsprospekt-14-12-2026-19-12-2026-00.pdf",
-      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-c6980b/ar/0?_ab=1&lf=HHZ",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a27acf-718d-779f-8d7c-95cecf0896a9/Aktionsprospekt-14-12-2026-19-12-2026-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "0b30eccfc95f0ddd122c24bf9e7302e68f125ab607a355708ccaf7685a8af5c2",
+        "pdfSha256": "654246518daea369903efb28b400f238aee05b27f020bdd65b1c84006482869c",
         "printedUnitPriceCents": 1245,
         "caption": "MILBONA Gorgonzola DOP Versch. Sorten. Gekühlt. Je 200 g 1 kg = 12.45"
       },
@@ -1061,12 +1061,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 37,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a275d2-ee9b-714f-ac29-09df87b3a08a/Aktionsprospekt-14-12-2026-19-12-2026-00.pdf",
-      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-c6980b/ar/0?_ab=1&lf=HHZ",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a27acf-718d-779f-8d7c-95cecf0896a9/Aktionsprospekt-14-12-2026-19-12-2026-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "0b30eccfc95f0ddd122c24bf9e7302e68f125ab607a355708ccaf7685a8af5c2",
+        "pdfSha256": "654246518daea369903efb28b400f238aee05b27f020bdd65b1c84006482869c",
         "printedUnitPriceCents": 532,
         "caption": "MILBONA Kashkaval Käse Gekühlt. Je 750 g 1 kg = 5.32"
       },
@@ -1086,12 +1086,12 @@
       "validFrom": "2026-12-14",
       "validTo": "2026-12-19",
       "pdfPage": 36,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a275d2-ee9b-714f-ac29-09df87b3a08a/Aktionsprospekt-14-12-2026-19-12-2026-00.pdf",
-      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-c6980b/ar/0?_ab=1&lf=HHZ",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a27acf-718d-779f-8d7c-95cecf0896a9/Aktionsprospekt-14-12-2026-19-12-2026-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "0b30eccfc95f0ddd122c24bf9e7302e68f125ab607a355708ccaf7685a8af5c2",
+        "pdfSha256": "654246518daea369903efb28b400f238aee05b27f020bdd65b1c84006482869c",
         "printedUnitPriceCents": 1106,
         "caption": "MILBONA Käse für den Ofen Versch. Sorten. Gekühlt. Je 180 g 1 kg = 11.06"
       },
