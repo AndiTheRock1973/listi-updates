@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026-12-14-automatic-ad869e738730",
-  "reviewedOn": "2026-12-14",
-  "lastCheckedOn": "2026-12-14",
-  "generatedAt": "2026-12-14T23:01:32+00:00",
+  "catalogVersion": "2026-12-17-automatic-fb76b0bd8d43",
+  "reviewedOn": "2026-12-17",
+  "lastCheckedOn": "2026-12-17",
+  "generatedAt": "2026-12-17T11:49:40+00:00",
   "coverage": "Automatische Auswahl: Pasta, Butter und Kaffee. Kein vollständiger Marktvergleich.",
   "sources": [
     {
@@ -36,12 +36,12 @@
       "validFrom": "2026-12-17",
       "validTo": "2026-12-19",
       "pdfPage": 64,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a275d2-ee9b-714f-ac29-09df87b3a08a/Aktionsprospekt-14-12-2026-19-12-2026-00.pdf",
-      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-c6980b/ar/0?_ab=1&lf=HHZ",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a27acf-718d-779f-8d7c-95cecf0896a9/Aktionsprospekt-14-12-2026-19-12-2026-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "0b30eccfc95f0ddd122c24bf9e7302e68f125ab607a355708ccaf7685a8af5c2",
+        "pdfSha256": "654246518daea369903efb28b400f238aee05b27f020bdd65b1c84006482869c",
         "printedUnitPriceCents": 998,
         "caption": "MELITTA Kaffee Auslese Versch. Sorten. Je 500 g 1 kg = 9.98"
       },
