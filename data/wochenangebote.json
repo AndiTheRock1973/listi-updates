@@ -1,126 +1,103 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026-12-17-automatic-fb76b0bd8d43",
-  "reviewedOn": "2026-12-17",
-  "lastCheckedOn": "2026-12-17",
-  "generatedAt": "2026-12-17T11:49:40+00:00",
+  "catalogVersion": "2026-12-21-automatic-b54d36f48ee4",
+  "reviewedOn": "2026-12-21",
+  "lastCheckedOn": "2026-12-21",
+  "generatedAt": "2026-12-21T13:20:51+00:00",
   "coverage": "Automatische Auswahl: Pasta, Butter und Kaffee. Kein vollständiger Marktvergleich.",
   "sources": [
     {
       "market": "PENNY",
       "state": "ok",
       "count": 3,
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-19"
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-26"
     },
     {
       "market": "Lidl",
       "state": "ok",
-      "count": 1,
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-19"
+      "count": 0,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-26"
     }
   ],
   "offers": [
     {
-      "id": "07ac7377c15379258d604a1e",
-      "market": "Lidl",
-      "location": "Maisach · Maisacher Straße 61",
-      "title": "MELITTA Kaffee Auslese",
-      "brand": "MELITTA",
-      "category": "coffee",
+      "id": "5f0444f66c4893ec4c81f201",
+      "market": "PENNY",
+      "location": "Eichenau · Hauptstraße 17–19",
+      "title": "BARILLA Pasta Collezione Zu 100% aus Hartweizen",
+      "brand": "BARILLA",
+      "category": "pasta",
       "variants": [],
       "attributes": [],
-      "priceCents": 499,
+      "priceCents": 149,
       "quantityGrams": 500,
-      "validFrom": "2026-12-17",
-      "validTo": "2026-12-19",
-      "pdfPage": 64,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a27acf-718d-779f-8d7c-95cecf0896a9/Aktionsprospekt-14-12-2026-19-12-2026-01.pdf",
-      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-24",
+      "pdfPage": 23,
+      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1448507/1/pdf/complete.pdf",
+      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1448507",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "654246518daea369903efb28b400f238aee05b27f020bdd65b1c84006482869c",
-        "printedUnitPriceCents": 998,
-        "caption": "MELITTA Kaffee Auslese Versch. Sorten. Je 500 g 1 kg = 9.98"
+        "pdfSha256": "47bda12fd6852ed65c5d1496861f5ba73a7e2cf21769b3651e16143752394610",
+        "printedUnitPriceCents": 298,
+        "caption": "BARILLA Pasta   Collezione Zu 100% aus  Hartweizen,   versch. Sorten, je 500 g (1 kg = 2.98)"
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
     },
     {
-      "id": "e28c85da2edae3e826ef1dda",
+      "id": "0b7c3aa7bb28107e7f3fcc9e",
       "market": "PENNY",
       "location": "Eichenau · Hauptstraße 17–19",
-      "title": "MEGGLE Feine Butter",
-      "brand": "MEGGLE",
+      "title": "BERCHTES- GADENER LAND Bio-Alpen- butter Mild gesäuert",
+      "brand": "BERCHTES-",
       "category": "butter",
       "variants": [],
-      "attributes": [],
-      "priceCents": 99,
+      "attributes": [
+        "bio"
+      ],
+      "priceCents": 269,
       "quantityGrams": 250,
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-19",
-      "pdfPage": 10,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1442693/2/pdf/complete.pdf",
-      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1442693",
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-24",
+      "pdfPage": 11,
+      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1448507/1/pdf/complete.pdf",
+      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1448507",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "3359e9440610f5603786c95ed37ea81ea1f070b238fa356d00371cf940e7723e",
-        "printedUnitPriceCents": 396,
-        "caption": "MEGGLE Feine  Butter je 250 g (1 kg =  3.96)"
+        "pdfSha256": "47bda12fd6852ed65c5d1496861f5ba73a7e2cf21769b3651e16143752394610",
+        "printedUnitPriceCents": 1076,
+        "caption": "BERCHTES- GADENER  LAND Bio-Alpen- butter Mild gesäuert, je 250 g (1 kg = 10.76)"
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
     },
     {
-      "id": "7c9e5262e61c41ec00d2e6cd",
+      "id": "938e986510c5a1906f2d0bc0",
       "market": "PENNY",
       "location": "Eichenau · Hauptstraße 17–19",
-      "title": "MELITTA Kaffeepads La Crema",
-      "brand": "MELITTA",
+      "title": "SENSEO Kaffeepads",
+      "brand": "SENSEO",
       "category": "coffee",
       "variants": [
         "pads"
       ],
       "attributes": [],
-      "priceCents": 333,
-      "quantityGrams": 235,
-      "validFrom": "2026-12-17",
-      "validTo": "2026-12-19",
-      "pdfPage": 42,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1442693/2/pdf/complete.pdf",
-      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1442693",
+      "priceCents": 222,
+      "quantityGrams": 111,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-24",
+      "pdfPage": 21,
+      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1448507/1/pdf/complete.pdf",
+      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1448507",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "3359e9440610f5603786c95ed37ea81ea1f070b238fa356d00371cf940e7723e",
-        "printedUnitPriceCents": 1417,
-        "caption": "MELITTA Kaffeepads La Crema, je 235 g (1 kg = 14.17) oder"
-      },
-      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
-    },
-    {
-      "id": "5ef7026c3fa8312b57fb3ea8",
-      "market": "PENNY",
-      "location": "Eichenau · Hauptstraße 17–19",
-      "title": "RAMA Mit Butter",
-      "brand": "RAMA",
-      "category": "butter",
-      "variants": [],
-      "attributes": [],
-      "priceCents": 199,
-      "quantityGrams": 400,
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-19",
-      "pdfPage": 10,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1442693/2/pdf/complete.pdf",
-      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1442693",
-      "verified": true,
-      "verificationMethod": "pdf_text_crosscheck",
-      "evidence": {
-        "pdfSha256": "3359e9440610f5603786c95ed37ea81ea1f070b238fa356d00371cf940e7723e",
-        "printedUnitPriceCents": 498,
-        "caption": "RAMA Mit  Butter je 400 g (1 kg =  4.98)"
+        "pdfSha256": "47bda12fd6852ed65c5d1496861f5ba73a7e2cf21769b3651e16143752394610",
+        "printedUnitPriceCents": 2000,
+        "caption": "SENSEO Kaffeepads Versch. Sorten, je 111 g (1 kg = 20.00)"
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
     }
