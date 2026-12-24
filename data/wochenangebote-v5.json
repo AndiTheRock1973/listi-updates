@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "catalogVersion": "2026-12-21-automatic-b54d36f48ee4",
-  "reviewedOn": "2026-12-21",
-  "lastCheckedOn": "2026-12-21",
-  "generatedAt": "2026-12-21T13:20:51+00:00",
+  "catalogVersion": "2026-12-24-automatic-b35758c4a4ff",
+  "reviewedOn": "2026-12-24",
+  "lastCheckedOn": "2026-12-24",
+  "generatedAt": "2026-12-24T12:40:32+00:00",
   "coverage": "Automatische Auswahl aus den eingerichteten Händlerquellen: Pasta, Butter, Kaffee, Toastbrot, Rindfleisch, Milch, Nudelsauce, Cola, Wurst, Käse, Brot, Eier, Joghurt, Quark, Sahne, Geflügel, Schweinefleisch, Obst, Gemüse, Reis und Mehl. Unklare und App-Sonderangebote werden ausgelassen. Kein vollständiger Marktvergleich.",
   "sources": [
     {
@@ -2219,13 +2219,13 @@
       "validFrom": "2026-12-21",
       "validTo": "2026-12-24",
       "pdfPage": 4,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-03.pdf",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-04.pdf",
       "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
         "caption": " Bauerngurken Ursprung: Spanien/Marokko Klasse I Je 750 g 1 kg = 3.32",
-        "pdfSha256": "6886c4b432e89488a82052193d759afa115d7fadf4f8ba1400d635368312242e",
+        "pdfSha256": "d34b72e12943c9b0b2f27c8ea1251bd5696acd09069a9e9d74eb6c0440be0bff",
         "printedUnitPriceCents": 332
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Menge, Zeitraum und Filialverfügbarkeit prüfen.",
@@ -2246,13 +2246,13 @@
       "validFrom": "2026-12-21",
       "validTo": "2026-12-24",
       "pdfPage": 12,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-03.pdf",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-04.pdf",
       "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_piece_price",
       "evidence": {
         "caption": "DELUXE Bicolor Brioche Croissant Mit Himbeer füllung. Je Stück",
-        "pdfSha256": "6886c4b432e89488a82052193d759afa115d7fadf4f8ba1400d635368312242e",
+        "pdfSha256": "d34b72e12943c9b0b2f27c8ea1251bd5696acd09069a9e9d74eb6c0440be0bff",
         "printedQuantity": "1 Stück",
         "priceLine": "0.99"
       },
@@ -2275,20 +2275,20 @@
       "validFrom": "2026-12-21",
       "validTo": "2026-12-24",
       "pdfPage": 2,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-03.pdf",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-04.pdf",
       "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
         "caption": " Dattelcherry- tomaten Ursprung: Spanien/ Marokko/Türkei Klasse I Je 500 g 1 kg = 2.70",
-        "pdfSha256": "6886c4b432e89488a82052193d759afa115d7fadf4f8ba1400d635368312242e",
+        "pdfSha256": "d34b72e12943c9b0b2f27c8ea1251bd5696acd09069a9e9d74eb6c0440be0bff",
         "printedUnitPriceCents": 270
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Menge, Zeitraum und Filialverfügbarkeit prüfen.",
       "quantityGrams": 500
     },
     {
-      "id": "f7c609d9cc172a082b0a9b7d",
+      "id": "265f5419a5e8a06e6eb27cf8",
       "market": "Lidl",
       "location": "Maisach · Maisacher Straße 61",
       "title": "Dunkle, kernlose Trauben Ursprung: Südafrika/ Brasilien/Peru Klasse I",
@@ -2298,18 +2298,18 @@
         "grape"
       ],
       "attributes": [],
-      "priceCents": 219,
+      "priceCents": 199,
       "validFrom": "2026-12-21",
       "validTo": "2026-12-24",
       "pdfPage": 4,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-03.pdf",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-04.pdf",
       "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "caption": " Dunkle, kernlose Trauben Ursprung: Südafrika/ Brasilien/Peru Klasse I Je 500 g 1 kg = 4.38",
-        "pdfSha256": "6886c4b432e89488a82052193d759afa115d7fadf4f8ba1400d635368312242e",
-        "printedUnitPriceCents": 438
+        "caption": " Dunkle, kernlose Trauben Ursprung: Südafrika/ Brasilien/Peru Klasse I Je 500 g 1 kg = 3.98",
+        "pdfSha256": "d34b72e12943c9b0b2f27c8ea1251bd5696acd09069a9e9d74eb6c0440be0bff",
+        "printedUnitPriceCents": 398
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Menge, Zeitraum und Filialverfügbarkeit prüfen.",
       "quantityGrams": 500
@@ -2329,13 +2329,13 @@
       "validFrom": "2026-12-21",
       "validTo": "2026-12-24",
       "pdfPage": 23,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-03.pdf",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-04.pdf",
       "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
         "caption": "LET'S HAVE A PARTY! Silberzwiebeln/ Mixed Pickles Je 300 g; 1 kg = 4.30",
-        "pdfSha256": "6886c4b432e89488a82052193d759afa115d7fadf4f8ba1400d635368312242e",
+        "pdfSha256": "d34b72e12943c9b0b2f27c8ea1251bd5696acd09069a9e9d74eb6c0440be0bff",
         "printedUnitPriceCents": 430
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Menge, Zeitraum und Filialverfügbarkeit prüfen.",
@@ -2357,12 +2357,12 @@
       "validFrom": "2026-12-21",
       "validTo": "2026-12-24",
       "pdfPage": 22,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-03.pdf",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-04.pdf",
       "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "6886c4b432e89488a82052193d759afa115d7fadf4f8ba1400d635368312242e",
+        "pdfSha256": "d34b72e12943c9b0b2f27c8ea1251bd5696acd09069a9e9d74eb6c0440be0bff",
         "printedUnitPriceCents": 873,
         "caption": "MILBONA Raclette Käse Classic In Scheiben. Gekühlt. Je 400 g 1 kg = 8.73"
       },
@@ -2383,12 +2383,12 @@
       "validFrom": "2026-12-21",
       "validTo": "2026-12-24",
       "pdfPage": 1,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-03.pdf",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-04.pdf",
       "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_volume_crosscheck",
       "evidence": {
-        "pdfSha256": "6886c4b432e89488a82052193d759afa115d7fadf4f8ba1400d635368312242e",
+        "pdfSha256": "d34b72e12943c9b0b2f27c8ea1251bd5696acd09069a9e9d74eb6c0440be0bff",
         "caption": "PEPSI Koffeinhaltig. Je 1,25 l zzgl. 0.25 Pfand 1 l = 0.47",
         "printedUnitPriceCents": 47
       },
@@ -2411,13 +2411,13 @@
       "validFrom": "2026-12-21",
       "validTo": "2026-12-24",
       "pdfPage": 4,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-03.pdf",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-04.pdf",
       "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
         "caption": " Romatomaten Ursprung: Spanien/Belgien Klasse I Je 500 g 1 kg = 1.98",
-        "pdfSha256": "6886c4b432e89488a82052193d759afa115d7fadf4f8ba1400d635368312242e",
+        "pdfSha256": "d34b72e12943c9b0b2f27c8ea1251bd5696acd09069a9e9d74eb6c0440be0bff",
         "printedUnitPriceCents": 198
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Menge, Zeitraum und Filialverfügbarkeit prüfen.",
@@ -2438,13 +2438,13 @@
       "validFrom": "2026-12-21",
       "validTo": "2026-12-24",
       "pdfPage": 3,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-03.pdf",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-04.pdf",
       "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
         "caption": " Zitronen Ursprung: Spanien/Italien Klasse I Je 500 g 1 kg = 1.98",
-        "pdfSha256": "6886c4b432e89488a82052193d759afa115d7fadf4f8ba1400d635368312242e",
+        "pdfSha256": "d34b72e12943c9b0b2f27c8ea1251bd5696acd09069a9e9d74eb6c0440be0bff",
         "printedUnitPriceCents": 198
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Menge, Zeitraum und Filialverfügbarkeit prüfen.",
