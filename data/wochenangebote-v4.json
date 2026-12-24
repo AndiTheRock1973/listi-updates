@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "catalogVersion": "2026-12-21-automatic-b54d36f48ee4",
-  "reviewedOn": "2026-12-21",
-  "lastCheckedOn": "2026-12-21",
-  "generatedAt": "2026-12-21T13:20:51+00:00",
+  "catalogVersion": "2026-12-24-automatic-b35758c4a4ff",
+  "reviewedOn": "2026-12-24",
+  "lastCheckedOn": "2026-12-24",
+  "generatedAt": "2026-12-24T12:40:32+00:00",
   "coverage": "Automatische Auswahl: Pasta, Butter, Kaffee, Toastbrot, Rindfleisch, Milch, Nudelsauce, Cola, Wurst und Käse. Kein vollständiger Marktvergleich.",
   "sources": [
     {
@@ -1230,12 +1230,12 @@
       "validFrom": "2026-12-21",
       "validTo": "2026-12-24",
       "pdfPage": 22,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-03.pdf",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-04.pdf",
       "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "6886c4b432e89488a82052193d759afa115d7fadf4f8ba1400d635368312242e",
+        "pdfSha256": "d34b72e12943c9b0b2f27c8ea1251bd5696acd09069a9e9d74eb6c0440be0bff",
         "printedUnitPriceCents": 873,
         "caption": "MILBONA Raclette Käse Classic In Scheiben. Gekühlt. Je 400 g 1 kg = 8.73"
       },
@@ -1256,12 +1256,12 @@
       "validFrom": "2026-12-21",
       "validTo": "2026-12-24",
       "pdfPage": 1,
-      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-03.pdf",
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-04.pdf",
       "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_volume_crosscheck",
       "evidence": {
-        "pdfSha256": "6886c4b432e89488a82052193d759afa115d7fadf4f8ba1400d635368312242e",
+        "pdfSha256": "d34b72e12943c9b0b2f27c8ea1251bd5696acd09069a9e9d74eb6c0440be0bff",
         "caption": "PEPSI Koffeinhaltig. Je 1,25 l zzgl. 0.25 Pfand 1 l = 0.47",
         "printedUnitPriceCents": 47
       },
