@@ -1,103 +1,76 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026-12-24-automatic-b35758c4a4ff",
-  "reviewedOn": "2026-12-24",
-  "lastCheckedOn": "2026-12-24",
-  "generatedAt": "2026-12-24T12:40:32+00:00",
+  "catalogVersion": "2026-12-28-automatic-b6a269a7b033",
+  "reviewedOn": "2026-12-28",
+  "lastCheckedOn": "2026-12-28",
+  "generatedAt": "2026-12-28T14:38:51+00:00",
   "coverage": "Automatische Auswahl: Pasta, Butter und Kaffee. Kein vollständiger Marktvergleich.",
   "sources": [
     {
       "market": "PENNY",
       "state": "ok",
-      "count": 3,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-26"
+      "count": 0,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02"
     },
     {
       "market": "Lidl",
       "state": "ok",
-      "count": 0,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-26"
+      "count": 2,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02"
     }
   ],
   "offers": [
     {
-      "id": "5f0444f66c4893ec4c81f201",
-      "market": "PENNY",
-      "location": "Eichenau · Hauptstraße 17–19",
-      "title": "BARILLA Pasta Collezione Zu 100% aus Hartweizen",
-      "brand": "BARILLA",
-      "category": "pasta",
+      "id": "41e4c7d6f33037db6684780b",
+      "market": "Lidl",
+      "location": "Maisach · Maisacher Straße 61",
+      "title": "JACOBS Kaffee-Kapseln",
+      "brand": "JACOBS",
+      "category": "coffee",
       "variants": [],
       "attributes": [],
-      "priceCents": 149,
-      "quantityGrams": 500,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "pdfPage": 23,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1448507/1/pdf/complete.pdf",
-      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1448507",
+      "priceCents": 749,
+      "quantityGrams": 208,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02",
+      "pdfPage": 13,
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a29965-d81c-7e7b-8fe3-57706d2bbff0/Aktionsprospekt-28-12-2026-02-01-2027-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-28-12-2026-02-01-2027-831cf5/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "47bda12fd6852ed65c5d1496861f5ba73a7e2cf21769b3651e16143752394610",
-        "printedUnitPriceCents": 298,
-        "caption": "BARILLA Pasta   Collezione Zu 100% aus  Hartweizen,   versch. Sorten, je 500 g (1 kg = 2.98)"
+        "pdfSha256": "b98cc7302a5603278192c0e62d789b749a793f208fdab820179c65eaa3eb48e7",
+        "printedUnitPriceCents": 3601,
+        "caption": "JACOBS Kaffee-Kapseln Versch. Sorten. Je 208 g; 1 kg = 36.01"
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
     },
     {
-      "id": "0b7c3aa7bb28107e7f3fcc9e",
-      "market": "PENNY",
-      "location": "Eichenau · Hauptstraße 17–19",
-      "title": "BERCHTES- GADENER LAND Bio-Alpen- butter Mild gesäuert",
-      "brand": "BERCHTES-",
-      "category": "butter",
-      "variants": [],
-      "attributes": [
-        "bio"
-      ],
-      "priceCents": 269,
-      "quantityGrams": 250,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "pdfPage": 11,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1448507/1/pdf/complete.pdf",
-      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1448507",
-      "verified": true,
-      "verificationMethod": "pdf_text_crosscheck",
-      "evidence": {
-        "pdfSha256": "47bda12fd6852ed65c5d1496861f5ba73a7e2cf21769b3651e16143752394610",
-        "printedUnitPriceCents": 1076,
-        "caption": "BERCHTES- GADENER  LAND Bio-Alpen- butter Mild gesäuert, je 250 g (1 kg = 10.76)"
-      },
-      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
-    },
-    {
-      "id": "938e986510c5a1906f2d0bc0",
-      "market": "PENNY",
-      "location": "Eichenau · Hauptstraße 17–19",
-      "title": "SENSEO Kaffeepads",
-      "brand": "SENSEO",
+      "id": "8ccbe26db1667c354af9a6af",
+      "market": "Lidl",
+      "location": "Maisach · Maisacher Straße 61",
+      "title": "MÖVENPICK Der Himmlische Gemahlen",
+      "brand": "MÖVENPICK",
       "category": "coffee",
       "variants": [
-        "pads"
+        "ground"
       ],
       "attributes": [],
-      "priceCents": 222,
-      "quantityGrams": 111,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "pdfPage": 21,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1448507/1/pdf/complete.pdf",
-      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1448507",
+      "priceCents": 649,
+      "quantityGrams": 500,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02",
+      "pdfPage": 14,
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a29965-d81c-7e7b-8fe3-57706d2bbff0/Aktionsprospekt-28-12-2026-02-01-2027-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-28-12-2026-02-01-2027-831cf5/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "47bda12fd6852ed65c5d1496861f5ba73a7e2cf21769b3651e16143752394610",
-        "printedUnitPriceCents": 2000,
-        "caption": "SENSEO Kaffeepads Versch. Sorten, je 111 g (1 kg = 20.00)"
+        "pdfSha256": "b98cc7302a5603278192c0e62d789b749a793f208fdab820179c65eaa3eb48e7",
+        "printedUnitPriceCents": 1298,
+        "caption": "MÖVENPICK Der Himmlische Gemahlen. Je 500 g 1 kg = 12.98"
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
     }
