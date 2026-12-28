@@ -1,51 +1,51 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026-12-24-automatic-b35758c4a4ff",
-  "reviewedOn": "2026-12-24",
-  "lastCheckedOn": "2026-12-24",
-  "generatedAt": "2026-12-24T12:40:32+00:00",
+  "catalogVersion": "2026-12-28-automatic-b6a269a7b033",
+  "reviewedOn": "2026-12-28",
+  "lastCheckedOn": "2026-12-28",
+  "generatedAt": "2026-12-28T14:38:51+00:00",
   "coverage": "Automatische Auswahl: Pasta, Butter und Kaffee. Kein vollständiger Marktvergleich.",
   "sources": [
     {
       "market": "PENNY",
       "state": "ok",
-      "count": 3,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-26"
+      "count": 0,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02"
     },
     {
       "market": "Lidl",
       "state": "ok",
-      "count": 0,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-26"
+      "count": 2,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02"
     },
     {
       "market": "ALDI SÜD",
       "state": "ok",
-      "count": 0,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24"
+      "count": 1,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02"
     },
     {
       "market": "EDEKA",
       "state": "ok",
-      "count": 3,
-      "validFrom": "2026-12-20",
-      "validTo": "2026-12-24"
+      "count": 0,
+      "validFrom": "2026-12-27",
+      "validTo": "2027-01-02"
     },
     {
       "market": "REWE",
-      "state": "failed",
-      "retained": 0,
-      "reason": "REWE Alling edition metadata missing"
+      "state": "ok",
+      "count": 1,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02"
     },
     {
       "market": "AEZ",
-      "state": "ok",
-      "count": 0,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-26"
+      "state": "failed",
+      "retained": 0,
+      "reason": "AEZ PDF edition missing"
     },
     {
       "market": "MÜLLER",
@@ -56,156 +56,106 @@
   ],
   "offers": [
     {
-      "id": "645def4e1c9260d5592151b1",
-      "market": "EDEKA",
-      "location": "Eichenau · Hauptstraße 55",
-      "title": "Bernbacher Die Guten Eiernudeln aus Bayern oder Bella Pasta aus 100% Hartweizengrieß",
-      "brand": "Bernbacher Die Guten",
-      "category": "pasta",
-      "variants": [],
-      "attributes": [],
-      "priceCents": 111,
-      "quantityGrams": 500,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "pdfPage": 11,
-      "pdfUrl": "https://blaetterkatalog.edeka.de/SUEDBAYERN/NeukaufSued/blaetterkatalog/pdf/complete.pdf",
-      "sourceUrl": "https://blaetterkatalog.edeka.de/SUEDBAYERN/NeukaufSued/index.html",
-      "verified": true,
-      "verificationMethod": "pdf_text_crosscheck",
-      "evidence": {
-        "pdfSha256": "41c28e80114f22d16677e00d785b4df76cfe3b1996dde9b8f170478b710968e2",
-        "printedUnitPriceCents": 222,
-        "caption": "Bernbacher Die Guten Eiernudeln aus Bayern oder Bella Pasta aus 100% Hartweizengrieß je 500g Beutel, 1kg=2.22"
-      },
-      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
-    },
-    {
-      "id": "e4ec6108c1a4c544311da643",
-      "market": "EDEKA",
-      "location": "Eichenau · Hauptstraße 55",
-      "title": "Nescafé Gold löslicher Kaffee",
-      "brand": "Nescafé Gold",
-      "category": "coffee",
-      "variants": [],
-      "attributes": [],
-      "priceCents": 699,
-      "quantityGrams": 200,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "pdfPage": 7,
-      "pdfUrl": "https://blaetterkatalog.edeka.de/SUEDBAYERN/NeukaufSued/blaetterkatalog/pdf/complete.pdf",
-      "sourceUrl": "https://blaetterkatalog.edeka.de/SUEDBAYERN/NeukaufSued/index.html",
-      "verified": true,
-      "verificationMethod": "pdf_text_crosscheck",
-      "evidence": {
-        "pdfSha256": "41c28e80114f22d16677e00d785b4df76cfe3b1996dde9b8f170478b710968e2",
-        "printedUnitPriceCents": 3495,
-        "caption": "Nescafé Gold löslicher Kaffee je 200g Glas 1kg=34.95"
-      },
-      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
-    },
-    {
-      "id": "b73632dcccc887b40889acb3",
-      "market": "EDEKA",
-      "location": "Eichenau · Hauptstraße 55",
-      "title": "Pasta Rey 1851 Nudeln aus Hartweizengrieß",
-      "brand": "Pasta Rey 1851",
-      "category": "pasta",
-      "variants": [],
-      "attributes": [],
-      "priceCents": 85,
-      "quantityGrams": 500,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "pdfPage": 11,
-      "pdfUrl": "https://blaetterkatalog.edeka.de/SUEDBAYERN/NeukaufSued/blaetterkatalog/pdf/complete.pdf",
-      "sourceUrl": "https://blaetterkatalog.edeka.de/SUEDBAYERN/NeukaufSued/index.html",
-      "verified": true,
-      "verificationMethod": "pdf_text_crosscheck",
-      "evidence": {
-        "pdfSha256": "41c28e80114f22d16677e00d785b4df76cfe3b1996dde9b8f170478b710968e2",
-        "printedUnitPriceCents": 170,
-        "caption": "Pasta Rey 1851 Nudeln aus Hartweizengrieß je 500g Beutel 1kg=1.70"
-      },
-      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
-    },
-    {
-      "id": "5f0444f66c4893ec4c81f201",
-      "market": "PENNY",
-      "location": "Eichenau · Hauptstraße 17–19",
-      "title": "BARILLA Pasta Collezione Zu 100% aus Hartweizen",
-      "brand": "BARILLA",
-      "category": "pasta",
-      "variants": [],
-      "attributes": [],
-      "priceCents": 149,
-      "quantityGrams": 500,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "pdfPage": 23,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1448507/1/pdf/complete.pdf",
-      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1448507",
-      "verified": true,
-      "verificationMethod": "pdf_text_crosscheck",
-      "evidence": {
-        "pdfSha256": "47bda12fd6852ed65c5d1496861f5ba73a7e2cf21769b3651e16143752394610",
-        "printedUnitPriceCents": 298,
-        "caption": "BARILLA Pasta   Collezione Zu 100% aus  Hartweizen,   versch. Sorten, je 500 g (1 kg = 2.98)"
-      },
-      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
-    },
-    {
-      "id": "0b7c3aa7bb28107e7f3fcc9e",
-      "market": "PENNY",
-      "location": "Eichenau · Hauptstraße 17–19",
-      "title": "BERCHTES- GADENER LAND Bio-Alpen- butter Mild gesäuert",
-      "brand": "BERCHTES-",
+      "id": "28d98c197cfe7b1dc021d189",
+      "market": "ALDI SÜD",
+      "location": "Alling · Gilchinger Straße 35",
+      "title": "HOCHE BUTTER Butter Genuss",
+      "brand": "HOCHE BUTTER",
       "category": "butter",
       "variants": [],
-      "attributes": [
-        "bio"
-      ],
-      "priceCents": 269,
+      "attributes": [],
+      "priceCents": 99,
       "quantityGrams": 250,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "pdfPage": 11,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1448507/1/pdf/complete.pdf",
-      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1448507",
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02",
+      "pdfPage": 6,
+      "pdfUrl": "https://view.publitas.com/73714/3610722/pdfs/fc683b94-a554-4013-835c-65dabe628c07.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
+      "sourceUrl": "https://prospekt.aldi-sued.de/kw53-26-op-mp",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "47bda12fd6852ed65c5d1496861f5ba73a7e2cf21769b3651e16143752394610",
-        "printedUnitPriceCents": 1076,
-        "caption": "BERCHTES- GADENER  LAND Bio-Alpen- butter Mild gesäuert, je 250 g (1 kg = 10.76)"
+        "pdfSha256": "6574132eb4abb2e5d8c75ecec57a1ed60ba5e0a63335c0016ecb250b56cf7bac",
+        "printedUnitPriceCents": 396,
+        "caption": "HOCHE BUTTER Butter Genuss 250-g-Packung; kg-Preis 3.96"
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
     },
     {
-      "id": "938e986510c5a1906f2d0bc0",
-      "market": "PENNY",
-      "location": "Eichenau · Hauptstraße 17–19",
-      "title": "SENSEO Kaffeepads",
-      "brand": "SENSEO",
+      "id": "41e4c7d6f33037db6684780b",
+      "market": "Lidl",
+      "location": "Maisach · Maisacher Straße 61",
+      "title": "JACOBS Kaffee-Kapseln",
+      "brand": "JACOBS",
       "category": "coffee",
-      "variants": [
-        "pads"
-      ],
+      "variants": [],
       "attributes": [],
-      "priceCents": 222,
-      "quantityGrams": 111,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "pdfPage": 21,
-      "pdfUrl": "https://penny-publish.blaetterkatalog.de/frontend/catalogs/1448507/1/pdf/complete.pdf",
-      "sourceUrl": "https://penny-publish.blaetterkatalog.de/frontend/getcatalog.do?catalogId=1448507",
+      "priceCents": 749,
+      "quantityGrams": 208,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02",
+      "pdfPage": 13,
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a29965-d81c-7e7b-8fe3-57706d2bbff0/Aktionsprospekt-28-12-2026-02-01-2027-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-28-12-2026-02-01-2027-831cf5/ar/0?_ab=1&lf=HHZ",
       "verified": true,
       "verificationMethod": "pdf_text_crosscheck",
       "evidence": {
-        "pdfSha256": "47bda12fd6852ed65c5d1496861f5ba73a7e2cf21769b3651e16143752394610",
-        "printedUnitPriceCents": 2000,
-        "caption": "SENSEO Kaffeepads Versch. Sorten, je 111 g (1 kg = 20.00)"
+        "pdfSha256": "b98cc7302a5603278192c0e62d789b749a793f208fdab820179c65eaa3eb48e7",
+        "printedUnitPriceCents": 3601,
+        "caption": "JACOBS Kaffee-Kapseln Versch. Sorten. Je 208 g; 1 kg = 36.01"
+      },
+      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
+    },
+    {
+      "id": "8ccbe26db1667c354af9a6af",
+      "market": "Lidl",
+      "location": "Maisach · Maisacher Straße 61",
+      "title": "MÖVENPICK Der Himmlische Gemahlen",
+      "brand": "MÖVENPICK",
+      "category": "coffee",
+      "variants": [
+        "ground"
+      ],
+      "attributes": [],
+      "priceCents": 649,
+      "quantityGrams": 500,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02",
+      "pdfPage": 14,
+      "pdfUrl": "https://assets.leaflets.schwarz/leaflets/pdfs/01a29965-d81c-7e7b-8fe3-57706d2bbff0/Aktionsprospekt-28-12-2026-02-01-2027-01.pdf",
+      "sourceUrl": "https://www.lidl.de/l/prospekte/aktionsprospekt-28-12-2026-02-01-2027-831cf5/ar/0?_ab=1&lf=HHZ",
+      "verified": true,
+      "verificationMethod": "pdf_text_crosscheck",
+      "evidence": {
+        "pdfSha256": "b98cc7302a5603278192c0e62d789b749a793f208fdab820179c65eaa3eb48e7",
+        "printedUnitPriceCents": 1298,
+        "caption": "MÖVENPICK Der Himmlische Gemahlen. Je 500 g 1 kg = 12.98"
+      },
+      "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
+    },
+    {
+      "id": "a57e12437fcf7baaea98966a",
+      "market": "REWE",
+      "location": "Alling · Gilchinger Straße 33",
+      "title": "Mövenpick Kaffee gemahlener Bohnenkaffee",
+      "brand": "Mövenpick",
+      "category": "coffee",
+      "variants": [
+        "ground"
+      ],
+      "attributes": [],
+      "priceCents": 549,
+      "quantityGrams": 500,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02",
+      "pdfPage": 21,
+      "pdfUrl": "https://view.publitas.com/89773/3638995/pdfs/b55eb6c0-b03e-4460-ac25-733179ec47e3.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27REWE%2520Markt%2520GmbH%2520-%2520rewe_2026_wk53_461921_v1.pdf",
+      "sourceUrl": "https://www.rewe.de/angebote/alling/461921/rewe-gilchinger-str-33/",
+      "verified": true,
+      "verificationMethod": "pdf_text_crosscheck",
+      "evidence": {
+        "pdfSha256": "705fc13a22a1a64217fa156fc2ef5caca0afa402403b83ffbc618efdb6286791",
+        "printedUnitPriceCents": 1098,
+        "caption": "Mövenpick Kaffee gemahlener Bohnenkaffee, je 500-g-Pckg. (1 kg = 10.98)"
       },
       "note": "Automatisch aus dem offiziellen Prospekt erfasst. Sorte, Packung, Vorrat und Filialverfügbarkeit im Prospekt prüfen."
     }
