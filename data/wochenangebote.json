@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026-12-28-automatic-b6a269a7b033",
-  "reviewedOn": "2026-12-28",
-  "lastCheckedOn": "2026-12-28",
-  "generatedAt": "2026-12-28T14:38:51+00:00",
+  "catalogVersion": "2026-12-31-automatic-55240dbbc878",
+  "reviewedOn": "2026-12-31",
+  "lastCheckedOn": "2026-12-31",
+  "generatedAt": "2026-12-31T13:19:43+00:00",
   "coverage": "Automatische Auswahl: Pasta, Butter und Kaffee. Kein vollständiger Marktvergleich.",
   "sources": [
     {
@@ -15,10 +15,9 @@
     },
     {
       "market": "Lidl",
-      "state": "ok",
-      "count": 2,
-      "validFrom": "2026-12-28",
-      "validTo": "2027-01-02"
+      "state": "failed",
+      "retained": 2,
+      "reason": "PDF and source dates disagree"
     }
   ],
   "offers": [
